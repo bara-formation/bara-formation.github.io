@@ -1,11 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.bara_formation.twa",
       "sha256_cert_fingerprints": [
-        "7C:45:61:03:95:C0:45:DE:E7:90:10:B0:4C:36:59:88:A1:25:17:0B:EA:7D:FE:9C:1A:FD:18:E6:BF:7B:7D:58",
+        "3C:40:2E:14:52:28:EE:20:BF:15:94:FC:81:9E:A2:DD:AF:27:50:31:CB:95:6A:DC:E0:A1:BF:AC:2A:95:3E:75",
         "5F:82:34:45:B4:9C:3D:9C:D8:8D:7C:AC:CA:73:A6:E5:4E:55:3A:5F:9E:45:92:B2:44:69:45:0C:65:3A:24:5A"
       ]
     }
