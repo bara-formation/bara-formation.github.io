@@ -1,0 +1,6 @@
+# Bara Formation — tous les robots sont les bienvenus, y compris ceux des moteurs à IA
+User-agent: *
+Allow: /
+Disallow: /bara-concours/admin.html
+
+Sitemap: https://bara-formation.github.io/sitemap.xml
